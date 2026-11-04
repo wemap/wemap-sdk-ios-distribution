@@ -24,7 +24,7 @@ Add the following dependency to your `Package.swift` file:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/wemap/wemap-sdk-ios-distribution.git", exact: "1.0.0-beta.1")
+    .package(url: "https://github.com/wemap/wemap-sdk-ios-distribution.git", exact: "1.0.0-beta.2")
 ]
 ```
 
@@ -32,7 +32,7 @@ Or add it through Xcode:
 
 1. In your Xcode project or workspace, click on `File > Add Packages Dependencies...`
 2. Paste the following GitHub URL into the search bar in the top right corner: https://github.com/wemap/wemap-sdk-ios-distribution
-3. Select the `Dependency Rule` you want to apply to the Wemap SDKs, using the latest version (ex.: 1.0.0-beta.1)
+3. Select the `Dependency Rule` you want to apply to the Wemap SDKs, using the latest version (ex.: 1.0.0-beta.2)
     - **A pre-release — any version carrying a suffix, such as `-beta.1` — requires `Exact Version`.** Swift Package Manager excludes pre-releases from version ranges, so `Up to Next Minor Version` will not resolve one.
     - For a stable version, we recommend selecting `Up to Next Minor Version`, specifying that version as the minimum version. This allows you to select the most recently released stable patch version of the SDKs.
 4. Click on `Add Package`.
