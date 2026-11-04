@@ -12,7 +12,7 @@ The Wemap SDKs provide comprehensive location tracking, routing, and navigation 
 
 Different Wemap SDKs have different requirements, but these are the common requirements applied to all of them.
 
-- iOS 15.0 or newer
+- iOS 15.5 or newer
 - Xcode 26.0 or newer
 - Swift 6.2 or newer
 
