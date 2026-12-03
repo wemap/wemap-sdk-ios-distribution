@@ -1,7 +1,7 @@
 // swift-tools-version:6.2
 import PackageDescription
 
-let version = "1.0.0-beta.2"
+let version = "1.0.0"
 let baseURL = "https://s3.eu-west-1.amazonaws.com/mobile.getwemap.com/releases/ios"
 
 let package = Package(
@@ -22,7 +22,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/maplibre/maplibre-gl-native-distribution.git",
-            exact: "7.0.0"
+            exact: "7.1.0"
         )
     ],
     targets: [
@@ -36,7 +36,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapCoreSDKBinary",
             url: "\(baseURL)/core/\(version)/WemapCoreSDK.zip",
-            checksum: "8b4fec963951e5f44a94de1b6aaa645e79cee3f70cf611d3459c5c7010017ea1"
+            checksum: "963824ef9e98bff0d818bd5a1c7e8841cf30013c8dc8c003deffbcdab6a7be0a"
         ),
         .target(
             name: "WemapMapSDKWrapper",
@@ -49,7 +49,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapMapSDKBinary",
             url: "\(baseURL)/map/\(version)/WemapMapSDK.zip",
-            checksum: "372542136cba724555bd7dc811d4106eac320bf1aec39b74099c3af9cf388606"
+            checksum: "e48580a8dcae05bf1b06280cf69102f492da9dfed5377d895cd5708ed4929155"
         ),
         .target(
             name: "WemapGeoARSDKWrapper",
@@ -61,7 +61,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapGeoARSDKBinary",
             url: "\(baseURL)/geoar/\(version)/WemapGeoARSDK.zip",
-            checksum: "cdc67b649d54f79a0437a33e5ccca7a5a52e4e8ad8881565a6160f1b4ad2316a"
+            checksum: "b2605179f82aa6615668e48c3ff0640363b08b607ff54c670368905e3bb1bf87"
         ),
         .target(
             name: "WemapPositioningSDKVPSARKitWrapper",
@@ -73,7 +73,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapPositioningSDKVPSARKitBinary",
             url: "\(baseURL)/positioning/vpsarkit/\(version)/WemapPositioningSDKVPSARKit.zip",
-            checksum: "6e9109e370975d00f9c17ea2d3a99aca030a5833852eaff174b69e5b7866598f"
+            checksum: "02e45a7d0f303c3980f780d60b731620d1a0a67224d45611aed5a37e73f71ba9"
         ),
          .target(
             name: "WemapPositioningSDKGPSWrapper",
@@ -85,7 +85,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapPositioningSDKGPSBinary",
             url: "\(baseURL)/positioning/gps/\(version)/WemapPositioningSDKGPS.zip",
-            checksum: "cbc60749710d17a9726d8b6fa5aa09aa2e6b5f9e95c910976f4c04c4d9dea617"
+            checksum: "898913549c55fade4a54f017b5d46efcfe283d4acb9b224393071d1b18131a4a"
         )
     ]
 )
