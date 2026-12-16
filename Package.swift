@@ -1,7 +1,7 @@
 // swift-tools-version:6.2
 import PackageDescription
 
-let version = "1.0.0"
+let version = "1.1.0"
 let baseURL = "https://s3.eu-west-1.amazonaws.com/mobile.getwemap.com/releases/ios"
 
 let package = Package(
@@ -36,7 +36,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapCoreSDKBinary",
             url: "\(baseURL)/core/\(version)/WemapCoreSDK.zip",
-            checksum: "963824ef9e98bff0d818bd5a1c7e8841cf30013c8dc8c003deffbcdab6a7be0a"
+            checksum: "eb3244b83e0879925f1d4c37fd756502d6a166448b4f34d85dcc6bf464cfc31d"
         ),
         .target(
             name: "WemapMapSDKWrapper",
@@ -49,7 +49,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapMapSDKBinary",
             url: "\(baseURL)/map/\(version)/WemapMapSDK.zip",
-            checksum: "e48580a8dcae05bf1b06280cf69102f492da9dfed5377d895cd5708ed4929155"
+            checksum: "59b582d1e359bd24d0537ab962f918575c53d1960564856def6516557607f4e9"
         ),
         .target(
             name: "WemapGeoARSDKWrapper",
@@ -61,7 +61,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapGeoARSDKBinary",
             url: "\(baseURL)/geoar/\(version)/WemapGeoARSDK.zip",
-            checksum: "b2605179f82aa6615668e48c3ff0640363b08b607ff54c670368905e3bb1bf87"
+            checksum: "d6632b4a4d74b2b0ff80285e9ff25a5ea2573be45e1b3998b1c3c213080262ae"
         ),
         .target(
             name: "WemapPositioningSDKVPSARKitWrapper",
@@ -73,7 +73,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapPositioningSDKVPSARKitBinary",
             url: "\(baseURL)/positioning/vpsarkit/\(version)/WemapPositioningSDKVPSARKit.zip",
-            checksum: "02e45a7d0f303c3980f780d60b731620d1a0a67224d45611aed5a37e73f71ba9"
+            checksum: "9b023835a5bc6ee70448229b5550b813af9e931411dcccd181143aadca09c04e"
         ),
          .target(
             name: "WemapPositioningSDKGPSWrapper",
@@ -85,7 +85,7 @@ let package = Package(
         .binaryTarget(
             name: "WemapPositioningSDKGPSBinary",
             url: "\(baseURL)/positioning/gps/\(version)/WemapPositioningSDKGPS.zip",
-            checksum: "898913549c55fade4a54f017b5d46efcfe283d4acb9b224393071d1b18131a4a"
+            checksum: "9723ba031845012a3c010dd5a52247b2acbc465c66b02f3c46f283f334b27d89"
         )
     ]
 )
