@@ -6,6 +6,29 @@ with the same tag. The sample apps keep their own log, in
 
 ---
 
+## [1.1.0](https://github.com/wemap/wemap-sdk-ios-distribution/releases/tag/1.1.0)
+
+### Added
+
+* Map: `MapPointOfInterestManaging` highlights several POIs at once in the map style's highlighted layers, with
+  `highlightPOIs`, `unhighlightPOIs`, `unhighlightAllPOIs()` and `getHighlightedPOIs()`
+* Map: a collection of POIs gives its `coordinateBounds`, to frame them on the map
+* Core+Map: `PackdataServicing.startPackdataDownload()` returns an `OperationHandle` that reports the bytes received
+  and the size of a packdata download, gives the `Packdata` and cancels the download
+
+### Changed
+
+* Core: a map loads up to 2000 of its POIs instead of 1000
+
+### Fixed
+
+* Map: two downloads of one map's packdata that end at the same time no longer fail one another
+* Map: a touch on a view laid inside the map view, a widget's card included, no longer pans or zooms the map,
+  selects the POI drawn under it or reports a touch on the map; a view meant to let the map's gestures through
+  sets `isUserInteractionEnabled` to `false`
+* Map: the room of a POI is drawn as selected as soon as the POI is selected, not at the next level change
+* Map: the room of a selected, hidden or filtered-out POI stays drawn after a level change
+
 ## [1.0.0](https://github.com/wemap/wemap-sdk-ios-distribution/releases/tag/1.0.0)
 
 ### Breaking changes
